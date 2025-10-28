@@ -1,0 +1,42 @@
+.info-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 120px;
+  padding: 85px 90px;
+  border-radius: 0 60px;
+  background: #000 url("../../images/banner-img.jpg") no-repeat;
+  background-size: cover;
+}
+
+.info-banner__title {
+  margin: 0;
+  font-size: 44px;
+  line-height: 48px;
+  font-weight: 300;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.info-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  width: 460px;
+}
+
+.info-banner__text {
+  margin: 0 0 30px;
+  text-align: right;
+  color: #fff;
+}
+
+.info-banner__link {
+  display: block;
+  padding: 7px;
+  border-radius: 40px;
+  width: 220px;
+  text-align: center;
+  color: rgba(29, 37, 45, 1);
+  background: rgba(214, 210, 196, 1);
+}

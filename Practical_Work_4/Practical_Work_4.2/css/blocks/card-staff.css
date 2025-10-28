@@ -1,0 +1,86 @@
+.card-staff {
+  padding: 30px;
+  width: 600px;
+  border-radius: 20px;
+  background: rgba(242, 243, 238, 1);
+  color: rgba(29, 37, 45, 1);
+}
+
+.card-staff__position {
+  margin: 0 0 5px;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 300;
+}
+
+.card-staff__name {
+  margin: 0 0 20px;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.card-staff__content {
+  display: flex;
+  gap: 30px;
+}
+
+.card-staff__image {
+  border-radius: 12px;
+  height: 330px;
+  width: 220px;
+}
+
+.card-staff__info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-between;
+  width: 290px;
+}
+
+.card-staff__quote {
+  margin: 0 0 20px;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 300;
+}
+
+.card-staff--center .card-staff__quote {
+  text-align: center;
+}
+
+.card-staff__experience {
+  margin: 0;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 300;
+  text-align: right;
+}
+
+.card-staff--center .card-staff__experience {
+  text-align: center;
+}
+
+.card-staff__links {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-staff__link {
+  padding: 7px;
+  border-radius: 40px;
+  width: 140px;
+  font-family: IBM Plex Sans;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  background: rgba(214, 210, 196, 1);
+}
+
+.card-staff__link--secondary {
+  background: unset;
+}

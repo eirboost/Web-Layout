@@ -1,0 +1,42 @@
+.advantages {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 0 auto;
+  padding: 0;
+  border-left: 1px solid rgba(29, 37, 45, 0.3);
+  border-right: 1px solid rgba(29, 37, 45, 0.3);
+  width: 992px;
+  list-style-type: none;
+}
+
+.advantages__item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 310px;
+  text-align: center;
+}
+
+.advantages__item--accent {
+  padding: 20px;
+  border-radius: 0 60px;
+  background: rgba(242, 243, 238, 1);
+}
+
+.advantages__number { 
+  font-size: 54px;
+  line-height: 60px;
+  font-weight: 200;
+}
+
+.advantages__text {
+  width: 190px;
+  font-family: IBM Plex Sans;
+  font-size: 16px;
+  line-height: 20px;
+}
+

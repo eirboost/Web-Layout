@@ -1,0 +1,118 @@
+.visually-hidden {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  white-space: nowrap;
+  border: 0;
+  clip: rect (0 0 0 0);
+  clip-path: inset(100%);
+}
+
+.construction {
+  display: grid;
+  grid-template-columns: 760px 440px;
+  gap: 40px;
+}
+
+.construction__gallery {
+  padding-top: 40px;
+}
+
+.construction__gallery-list {
+  display: grid;
+  grid-template-columns: 160px 190px 160px 160px;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+.construction__gallery-item--flat {
+  grid-column: span 2;
+}
+
+.construction__gallery-item--tall {
+  grid-row: span 2;
+}
+
+.construction__updates {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 96px;
+  padding: 40px 0 0 100px;
+  border-left: 1px solid #053947;
+}
+
+.construction__updates-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.construction__updates-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.construction__updates-back-text {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.construction__updates-period {
+  margin: 0;
+  font-family: Fira Sans Extra Condensed;
+  font-size: 40px;
+  line-height: 44px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.construction__updates-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding-left: 14px;
+}
+
+.construction__updateds-text {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.construction__updates-nav {
+  display: flex;
+  gap: 40px;
+}
+
+.construction__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.construction__link-text {
+  width: 100px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  text-align: right;
+  color: #B68E6C;
+}
+
+.construction__link--next {
+  flex-direction: row-reverse;
+}
+
+.construction__link--next .construction__link-text{
+  text-align: left;
+}
